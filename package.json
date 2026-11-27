@@ -1,0 +1,12 @@
+
+{
+  "name": "node-practicals",
+  "version": "1.0.0",
+  "description": "Node.js practicals",
+  "main": "myfirst.js",
+  "scripts": {
+    "start": "node myfirst.js"
+  },
+  "author": "Student",
+  "license": "ISC"
+}
